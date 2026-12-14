@@ -1,0 +1,6 @@
+{
+  "name": "FolioPDF",
+  "description": "Offline PDF editor to inspect, edit text and images inside uploaded PDFs with encrypted local storage and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

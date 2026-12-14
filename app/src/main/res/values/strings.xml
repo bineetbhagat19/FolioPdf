@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">FolioPDF</string>
+    <string name="tagline">Precision Offline PDF Studio</string>
+    <string name="vault_encrypted_badge">AES-256 Encrypted Local Vault</string>
+    <string name="import_pdf">Import PDF</string>
+    <string name="create_sample_pdf">Try Sample PDF</string>
+    <string name="empty_vault_title">Your Offline Vault Is Ready</string>
+    <string name="empty_vault_subtitle">Upload any PDF from your device to edit text, replace or insert images, and save offline with AES-256 local encryption.</string>
+    <string name="search_vault_hint">Search documents…</string>
+    <string name="offline_ready">Offline Ready</string>
+    <string name="save_changes">Save</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="share_pdf">Share</string>
+    <string name="add_text">Add Text</string>
+    <string name="add_image">Add Image</string>
+    <string name="edit_text_title">Edit PDF Text</string>
+    <string name="edit_image_title">Edit PDF Image</string>
+    <string name="add_text_title">Insert Text Layer</string>
+    <string name="delete_doc">Delete</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>
